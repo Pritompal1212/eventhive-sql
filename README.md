@@ -95,4 +95,4 @@ Run the `CREATE TABLE` statements and sample `INSERT` statements in PostgreSQL f
 
 ## Viva Video
 
-I have my publicly accessible Google Drive video link here after uploading it.
+I have my publicly accessible Google Drive video link into the portal
